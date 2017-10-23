@@ -1,4 +1,5 @@
-
+[Make sure node js 8 or higher is installed!](https://nodejs.org/en/download/current/) (use the "current" button!)<br> ![current-node](https://cdn.discordapp.com/attachments/347923404357107712/350382857908125697/unknown.png)
+<br>
 First open a command prompt in the directory where you want your bot to run in.
 
 > Copy the folder location, then navigate to that location using `cd <folder location>`
