@@ -3,7 +3,7 @@ First open a command prompt in the directory where you want your bot to run in.
 
 > Copy the folder location, then navigate to that location using `cd <folder location>`
 
-Install Spark by typing `npm install spark`
+Install Spark by typing `npm install sparkbots`
 
 In your project folder you can make a javascript file (app.js for example)
 and add the following stuff:
