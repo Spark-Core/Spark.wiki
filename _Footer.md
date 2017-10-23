@@ -1,0 +1,1 @@
+Found bugs, issues, or want to make a change to the wiki? Feel free to [open an issue](https://github.com/TobiasFeld22/Easy-Discord-Bot/issues/new).
