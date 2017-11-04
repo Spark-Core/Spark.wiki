@@ -10,7 +10,7 @@ In your project folder you can make a javascript file (app.js for example)
 and add the following stuff:
 
 ```js
-const Spark = require("spark")
+const Spark = require("sparkbots")
 
 Spark.start({
 prefix: "prefix-here",
